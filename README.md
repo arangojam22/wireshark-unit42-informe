@@ -135,8 +135,7 @@ PCAP de 1062 paquetes.
 - El cliente tiene la MAC `f8:ff:c2:04:a5:7b`, que Wireshark resuelve como Apple. Pide la IP `172.16.1[.]38` y su opción 12 (`Host Name`) es `jeremiahs-MBP`.
 - `nbns`: 11 paquetes de `172.16.1.38` al broadcast `172.16.1.255` con el nombre `JEREMIAHS-MBP<00>`. Coincide con el de DHCP.
 
-![basic](capturas/t03-01-pcap1-basic.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20202718.png)
 ### PCAP 2: equipo Windows
 
 PCAP de 422 paquetes.
