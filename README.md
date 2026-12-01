@@ -45,8 +45,7 @@ PCAP: `Wireshark-tutorial-column-setup.pcap` (4065 paquetes).
 
 Muestra 70 de 4065 paquetes. Sin excluir SSDP se veían 74. En la captura se observa el equipo `172.16.1.135` y tráfico SSDP a `239.255.255.250:1900`.
 
-![Columnas personalizadas](capturas/t01-01-columnas.png)
-
+![Columnas personalizadas](capturas/cap3.png)
 
 ---
 
@@ -60,7 +59,9 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 | `basic+` | `(http.request or tls.handshake.type eq 1 or (tcp.flags.syn eq 1 and tcp.flags.ack eq 0)) and !(ssdp)` |
 | `basic+dns` | `basic+` más tráfico DNS |
 
-![Botones de filtro](capturas/t02-00-botones-filtro.png)
+
+
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-12-01%20172802.png)
 
 ### PCAP 1: peticiones HTTP repetidas
 
@@ -69,8 +70,7 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 - Con `tcp.stream eq 14` se ve el `User-Agent` `Mozilla/4.08 (Charon; Inferno)`, las cabeceras, datos binarios y una respuesta `404 Not Found`.
 - El tutorial atribuye el tráfico a Loki Bot. El PCAP por sí solo no demuestra la familia.
 
-![http.request](capturas/t02-01-pcap1-http-request.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20160030.png)
 
 
 ### PCAP 2: dominio y TLS sospechoso
@@ -80,8 +80,7 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 - Después hay un `GET /` HTTP a esa IP por el puerto 80, y conexiones TLS repetidas a `2.56.177[.]122:443` con nombres que empiezan por `magizanq` y `magiketc`.
 - El tutorial lo relaciona con IcedID.
 
-![basic en PCAP 2](capturas/t02-05-pcap2-basic.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20201557.png)
 
 ### PCAP 3: DNS dinámico y puerto 7888
 
@@ -91,8 +90,7 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 - `tcp.port == 7888 and tcp.flags.syn == 1 and tcp.flags.ack == 0` muestra un único SYN a los 84,277665 s, de `10.6.5.101:49684` a `87.121.221[.]212:7888`, 3,6 ms después de la respuesta DNS.
 - El tutorial lo asocia con Ave Maria RAT. El dominio es `adaisreal[.]ddns[.]net`.
 
-![basic en PCAP 3](capturas/t02-08a-pcap3-basic.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20174824.png)
 
 
 ### PCAP 4: FTP y exfiltración
@@ -106,8 +104,7 @@ PCAP de 457 paquetes. Equipo `10.8.15.101`.
 - El nombre del archivo de `STOR` empieza por `PW_` e incluye el nombre del equipo. Usuario y contraseña viajan en claro: se han ocultado en las capturas.
 - El filtro `smtp or dns` da 35 paquetes (7,7 %), todos DNS, y ningún SMTP.
 
-![DNS y HTTPS a ipify](capturas/t02-11a-pcap4-ipify.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20185415.png)
 
 ### PCAP 5: spambot (DNS y SMTP)
 
@@ -120,8 +117,7 @@ PCAP de 6994 paquetes. Equipo `10.3.16.101`, DNS `10.3.16.2`.
 - `smtp.data.fragment`: 7 mensajes entre los 135,02 s y los 141,85 s.
 - El tutorial lo identifica como tráfico de un spambot.
 
-![smtp or dns](capturas/t02-14-pcap5-smtp-dns.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20193237.png)
 
 ### Práctica adicional: DHCP en el PCAP 1
 
@@ -156,8 +152,7 @@ PCAP de 422 paquetes.
 - La respuesta es `HTTP/1.1 200 OK` de un servidor `Apache/2.4.6 (CentOS)` con `PHP/7.4.30`.
 - `kerberos.CNameString` permite ver el nombre de usuario como columna (oculto en la captura).
 
-![Peticiones HTTP](capturas/t03-05-pcap3-http.png)
-
+![Columnas personalizadas](capturas/Captura%20de%20pantalla%202026-11-30%20204852.png)
 
 ---
 
