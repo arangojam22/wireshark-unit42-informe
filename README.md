@@ -47,7 +47,6 @@ Muestra 70 de 4065 paquetes. Sin excluir SSDP se veían 74. En la captura se obs
 
 ![Columnas personalizadas](capturas/t01-01-columnas.png)
 
-![Filtro basic en el PCAP de columnas](capturas/t01-02-filtro-basic.png)
 
 ---
 
@@ -72,9 +71,7 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 
 ![http.request](capturas/t02-01-pcap1-http-request.png)
 
-![POST repetidos](capturas/t02-02-pcap1-post.png)
 
-![Flujo tcp.stream 14](capturas/t02-03-pcap1-stream14.png)
 
 ### PCAP 2: dominio y TLS sospechoso
 
@@ -85,9 +82,6 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 
 ![basic en PCAP 2](capturas/t02-05-pcap2-basic.png)
 
-![basic+ en PCAP 2](capturas/t02-06-pcap2-basic-plus.png)
-
-![Consulta y respuesta DNS](capturas/t02-07-pcap2-dns.png)
 
 ### PCAP 3: DNS dinámico y puerto 7888
 
@@ -99,15 +93,7 @@ Cinco PCAP en `Wireshark-tutorial-filter-expressions-5-pcaps.zip`. Se crearon tr
 
 ![basic en PCAP 3](capturas/t02-08a-pcap3-basic.png)
 
-![basic+dns en PCAP 3](capturas/t02-08-pcap3-basic-dns.png)
 
-![Consulta DNS adaisreal](capturas/t02-08-pcap3-dns.png)
-
-![Respuesta DNS](capturas/t02-08-pcap3-dns-respuesta.png)
-
-![Tráfico al puerto 7888](capturas/t02-09-pcap3-tcp-7888.png)
-
-![SYN al puerto 7888](capturas/t02-10-pcap3-syn.png)
 
 ### PCAP 4: FTP y exfiltración
 
@@ -122,13 +108,6 @@ PCAP de 457 paquetes. Equipo `10.8.15.101`.
 
 ![DNS y HTTPS a ipify](capturas/t02-11a-pcap4-ipify.png)
 
-![Respuesta DNS de valvulasthermovalve](capturas/t02-11-pcap4-dns-respuesta.png)
-
-![SYN al puerto 21](capturas/t02-11b-pcap4-syn-21.png)
-
-![Comandos FTP (datos sensibles ocultos)](capturas/t02-12-pcap4-ftp.png)
-
-![smtp or dns en PCAP 4](capturas/t02-13-pcap4-smtp-dns-sin-smtp.png)
 
 ### PCAP 5: spambot (DNS y SMTP)
 
@@ -143,17 +122,10 @@ PCAP de 6994 paquetes. Equipo `10.3.16.101`, DNS `10.3.16.2`.
 
 ![smtp or dns](capturas/t02-14-pcap5-smtp-dns.png)
 
-![Comandos SMTP (datos ocultos)](capturas/t02-15-pcap5-smtp-ocultado.png)
-
-![STARTTLS](capturas/t02-15b-pcap5-starttls.png)
-
-![Mensajes SMTP](capturas/t02-16-pcap5-data-fragment.png)
 
 ### Práctica adicional: DHCP en el PCAP 1
 
 En `Wireshark-tutorial-filter-expressions-1-of-5.pcap`, el filtro `dhcp` muestra un `DHCP Request` y su `ACK`. La MAC del cliente es `78:c2:3b:b8:93:e8` y la IP solicitada, `10.8.15.101`.
-
-![DHCP de práctica](capturas/t02-extra-dhcp.png)
 
 ---
 
@@ -169,18 +141,12 @@ PCAP de 1062 paquetes.
 
 ![basic](capturas/t03-01-pcap1-basic.png)
 
-![DHCP](capturas/t03-02-dhcp.png)
-
-![NBNS](capturas/t03-03-nbns.png)
-
 ### PCAP 2: equipo Windows
 
 PCAP de 422 paquetes.
 
 - `nbns`: 22 paquetes (5,2 %) de `172.16.1.101`, con MAC `78:c2:3b:b8:93:e8`.
 - Registra el nombre `DESKTOP-HVKYP4S` y el grupo `WORKGROUP`. El prefijo `DESKTOP-` es típico de Windows.
-
-![NBNS en PCAP 2](capturas/t03-04-pcap2-nbns.png)
 
 ### PCAP 3: sistema operativo y navegador
 
@@ -192,9 +158,6 @@ PCAP de 422 paquetes.
 
 ![Peticiones HTTP](capturas/t03-05-pcap3-http.png)
 
-![User-Agent en el flujo TCP](capturas/t03-06-useragent.png)
-
-![Kerberos (usuario oculto)](capturas/t03-07-kerberos.png)
 
 ---
 
